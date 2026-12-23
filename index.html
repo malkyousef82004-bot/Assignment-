@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>مبادرة البيئة والتطوع</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <div class="container topbar">
+      <a href="#hero" class="logo">مبادرة البيئة والتطوع</a>
+      <nav>
+        <a href="#hero">الرئيسية</a>
+        <a href="#about">نبذة وأهدافنا</a>
+        <a href="#participate">شارك معنا</a>
+        <a href="#volunteer">نموذج التطوع</a>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+
+    <section id="hero" class="hero">
+      <div class="container hero-box">
+        <div class="hero-main">
+          <h1>نحمي بيئتنا ونصنع أثراً أفضل</h1>
+          <p>
+            مبادرة تطوعية تهدف إلى نشر الوعي البيئي وتشجيع الناس على المشاركة في أنشطة
+            تحافظ على النظافة والطبيعة وتخدم المجتمع المحلي.
+          </p>
+          <div class="hero-btns">
+            <a href="#volunteer" class="btn">سجّل كمتطوع</a>
+            <a href="#about" class="btn btn-light">أهداف المبادرة</a>
+          </div>
+        </div>
+
+        <aside class="mission">
+          <h2>مهمتنا</h2>
+          <p>
+            تحويل الاهتمام بالبيئة إلى خطوات عملية ومستمرة من خلال حملات تطوعية
+            وتوعوية قريبة من الناس وسهلة التطبيق.
+          </p>
+        </aside>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2>نبذة عنا وأهدافنا</h2>
+        <p class="intro">
+          نعمل كفريق تطوعي لدعم المبادرات البيئية وتنمية روح المسؤولية تجاه محيطنا.
+        </p>
+
+        <div class="about-grid">
+          <article class="card">
+            <h3>من نحن</h3>
+            <p>
+              مجموعة من المتطوعين والمهتمين بالشأن البيئي اجتمعنا لتنظيم أنشطة بسيطة
+              ومؤثرة مثل التوعية، تقليل الهدر، والعناية بالمساحات الخضراء.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>نشر الوعي البيئي</h3>
+            <p>
+              توضيح السلوكيات اليومية التي تحمي البيئة بأسلوب عملي ومفهوم للجميع.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>تشجيع التطوع</h3>
+            <p>
+              إتاحة فرص واضحة للراغبين في المساهمة حسب وقتهم وقدرتهم.
+            </p>
+          </article>
+
+          <article class="card">
+            <h3>حماية الموارد</h3>
+            <p>
+              دعم الأفكار التي تقلل النفايات وتشجع على إعادة الاستخدام والترشيد.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="participate" class="section alt-bg">
+      <div class="container">
+        <h2>شارك معنا</h2>
+        <p class="intro">
+          تقدر تشارك بطرق مختلفة بحسب المجال اللي بترتاح فيه.
+        </p>
+
+        <div class="ways-grid">
+          <article class="card">
+            <h3>العمل الميداني</h3>
+            <p>المشاركة في الحملات والتنظيف وتجهيز الأنشطة على أرض الواقع.</p>
+          </article>
+
+          <article class="card">
+            <h3>التوعية والمحتوى</h3>
+            <p>إعداد منشورات ورسائل توعوية لنشر الفكرة عبر المنصات.</p>
+          </article>
+
+          <article class="card">
+            <h3>التنظيم والمتابعة</h3>
+            <p>المساعدة في ترتيب الفعاليات وتنسيق المشاركين.</p>
+          </article>
+
+          <article class="card">
+            <h3>دعم المبادرات</h3>
+            <p>توفير مواد أو أدوات بسيطة تساعد في تنفيذ الأنشطة.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="volunteer" class="section">
+      <div class="container">
+        <h2>نموذج التطوع</h2>
+        <p class="intro">
+          عبّي البيانات التالية إذا حابب تنضم للفريق التطوعي.
+        </p>
+
+        <form class="volunteer-form" id="volunteerForm" novalidate>
+          <div class="field">
+            <label for="name">الاسم الكامل</label>
+            <input type="text" id="name" name="name" placeholder="اكتب اسمك" required>
+          </div>
+
+          <div class="field">
+            <label for="email">البريد الإلكتروني</label>
+            <input type="email" id="email" name="email" placeholder="name@example.com" required>
+          </div>
+
+          <div class="field">
+            <label for="phone">رقم الجوال</label>
+            <input type="tel" id="phone" name="phone" placeholder="0590000000" required>
+          </div>
+
+          <div class="field">
+            <label for="role">مجال التطوع</label>
+            <select id="role" name="role" required>
+              <option value="">اختر المجال</option>
+              <option value="field">العمل الميداني</option>
+              <option value="awareness">التوعية والمحتوى</option>
+              <option value="org">التنظيم والمتابعة</option>
+              <option value="support">دعم المبادرات</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="notes">ملاحظات</label>
+            <textarea id="notes" name="notes" rows="4" placeholder="أخبرنا عن اهتمامك أو وقتك المتاح"></textarea>
+          </div>
+
+          <button type="submit" class="btn">إرسال الطلب</button>
+          <p id="formMessage" class="form-msg" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container footer-box">
+      <p>مبادرة البيئة والتطوع</p>
+      <p>جميع الحقوق محفوظة © 2026</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
